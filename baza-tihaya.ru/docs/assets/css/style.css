@@ -1,0 +1,136 @@
+/* Основные стили */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.sidebar {
+            
+            position: fixed; /* Фиксируем позицию */
+            top: 0;          /* Навигация сверху */
+            width: 100%;     /* Ширина на всю страницу */
+            z-index: 1000;   /* Для перекрытия содержимого */
+
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.bg-success {
+    background-color: #198754 !important;
+}
+
+.bg-info {
+    background-color: #0dcaf0 !important;
+}
+
+/* Стили для страницы бронирования */
+#bookingForm .card {
+    margin-bottom: 20px;
+}
+
+/* Стили для футера */
+footer {
+    background-color: #343a40;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Адаптивные стили */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+}
+
+/* Стиль для карточек с фоновым изображением */
+.card-with-bg {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.2;
+    z-index: 0;
+}
+
+.card-bg-content {
+    position: relative;
+    z-index: 1;
+}
+.card-with-bg::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.7);
+    z-index: 0.5;
+}
+
+/* Стили для стрелок карусели */
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 8%; /* Увеличиваем область клика */
+        opacity: 1; /* Всегда видимые стрелки */
+    }
+    
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 10rem; /* Увеличиваем размер иконок */
+        height: 10rem;
+        background-size: 100% 100%; /* Полное заполнение */
+        filter: brightness(0) invert(1); /* Делаем стрелки белыми */
+    }
+    
+    /* Дополнительные стили для лучшей видимости */
+    .carousel-control-prev {
+        left: 15px; /* Отступ от края */
+    }
+    
+    .carousel-control-next {
+        right: 15px; /* Отступ от края */
+    }
+    
+    /* Затемнение фона для лучшей видимости стрелок */
+    .carousel-control-prev::before,
+    .carousel-control-next::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 50%;
+        z-index: -1;
+    }

@@ -1,0 +1,28 @@
+/resort-site/
+│
+├── /admin/
+│   ├── dashboard.php
+│   ├── bookings.php
+│   ├── clients.php
+│   ├── houses.php
+│   ├── sauna.php
+│   ├── workers.php
+│   ├── settings.php
+│   └── statistics.php
+│
+├── /includes/
+│   ├── config.php
+│   ├── db.php
+│   ├── functions.php
+│   ├── header.php
+│   └── footer.php
+│
+├── /assets/
+│   ├── /css/
+│   ├── /js/
+│   └── /img/
+│
+├── index.php
+├── booking.php
+├── contact.php
+└── about.php
